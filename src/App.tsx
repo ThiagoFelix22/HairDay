@@ -9,7 +9,7 @@ function App() {
         <img 
         src={hairday}
         alt="HairDay Logo"
-        className="py-3 px-5 bg-gray-600 rounded-br-xl absolute top-0 left-0"
+        className="self-start py-3 px-5 bg-gray-600 rounded-xl lg:rounded-none lg:rounded-br-xl lg:absolute lg:top-0 lg:left-0"
          />
        <Sidebar /> 
        <AgendaView />

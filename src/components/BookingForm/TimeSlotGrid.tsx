@@ -18,9 +18,9 @@ export default function TimeSlotGrid({ selected, onSelectTime }: TimeSlotGridPro
           {Object.entries(timeSlots).map(([period, slots]) => (
             <div key={period} className="flex flex-col gap-2">
               <p className="font-sans text-base/6 font-normal text-gray-200 mt-1">{period}</p>
-              <div className="flex flex-wrap gap-2">
+              <div className="grid grid-cols-4 gap-2 sm:flex sm:flex-wrap">
                 {slots.map((slot) => (
-                  <button key={slot} className={`w-fit py-2 px-5 rounded-lg border transition-colors cursor-pointer font-sans text-base/6 font-normal ${
+                  <button key={slot} className={`sm:w-fit py-2 px-0 sm:px-5 rounded-lg border transition-colors cursor-pointer font-sans text-base/6 font-normal ${
     selected === slot
     ? 'border-yellow-600 text-black text-yellow' 
     : 'bg-gray-600 border-gray-500 text-gray-200 hover:bg-gray-500'

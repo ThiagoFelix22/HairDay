@@ -13,13 +13,13 @@ export default function AgendaView() {
   return appointments.filter((a) => a.date === key && a.period === period)
 }
     return (
-        <div className="mx-auto flex flex-col gap-8 max-w-170.5 w-full py-20">
-            <div className="flex justify-between gap-6">
+        <div className="mx-auto flex flex-col gap-8 max-w-170.5 w-full py-6 px-1 sm:px-0 lg:py-20">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 sm:gap-6">
                <div className="flex  flex-col gap-1">
                  <h2 className="font-sans text-2xl/8 font-bold text-gray-100">Sua agenda</h2>
                   <p className="text-sm/5 font-normal text-gray-300">Consulte os seus cortes de cabelo agendados por dia</p>
                </div>
-                <div className="flex items-center justify-center gap-2 cursor-pointer focus-within:border-yellow-dark transition-colors p-3 rounded-xl border border-gray-500">
+                <div className="flex items-center justify-center gap-2 shrink-0 cursor-pointer focus-within:border-yellow-dark transition-colors p-3 rounded-xl border border-gray-500">
                   <Calendar size={20} className="mb-0.5 text-yellow"/>
                  <input type="date" 
                  className=

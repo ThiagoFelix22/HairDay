@@ -20,7 +20,7 @@
    }
 
       return (
-          <div className="p-20 bg-gray-700 rounded-xl max-w-124.5 w-full flex flex-col gap-6">
+          <div className="p-6 sm:p-10 lg:p-20 bg-gray-700 rounded-xl lg:max-w-124.5 w-full flex flex-col gap-6">
               <div className="space-y-1 w-full">
                 <h2 className="font-sans text-2xl/8 font-bold text-gray-100">Agende um atendimento</h2>
                 <p className="font-sans text-sm/5 font-normal text-gray-300">
